@@ -1,0 +1,1635 @@
+{
+  "tldrawFileFormatVersion": 1,
+  "schema": {
+    "schemaVersion": 2,
+    "sequences": {
+      "com.tldraw.store": 4,
+      "com.tldraw.asset": 1,
+      "com.tldraw.camera": 1,
+      "com.tldraw.document": 2,
+      "com.tldraw.instance": 25,
+      "com.tldraw.instance_page_state": 5,
+      "com.tldraw.page": 1,
+      "com.tldraw.pointer": 1,
+      "com.tldraw.shape": 4,
+      "com.tldraw.shape.geo": 10,
+      "com.tldraw.shape.text": 3,
+      "com.tldraw.shape.note": 9,
+      "com.tldraw.shape.arrow": 6
+    }
+  },
+  "records": [
+    {
+      "id": "document:document",
+      "typeName": "document",
+      "gridSize": 10,
+      "name": "MenuBuilder — Stance & View Statechart",
+      "meta": {}
+    },
+    {
+      "id": "page:76ce5063",
+      "typeName": "page",
+      "name": "Page 1",
+      "index": "a1",
+      "meta": {}
+    },
+    {
+      "id": "instance_page_state:page:76ce5063",
+      "typeName": "instance_page_state",
+      "pageId": "page:76ce5063",
+      "selectedShapeIds": [],
+      "hintingShapeIds": [],
+      "erasingShapeIds": [],
+      "hoveredShapeId": null,
+      "editingShapeId": null,
+      "croppingShapeId": null,
+      "focusedGroupId": null,
+      "meta": {}
+    },
+    {
+      "id": "camera:page:76ce5063",
+      "typeName": "camera",
+      "x": 0,
+      "y": 0,
+      "z": 1,
+      "meta": {}
+    },
+    {
+      "id": "shape:a1",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 40,
+      "y": -200,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "a1",
+      "meta": {},
+      "props": {
+        "w": 1400,
+        "h": 70,
+        "geo": "rectangle",
+        "color": "black",
+        "fill": "none",
+        "text": "MENUBUILDER — VIEW STATECHART & STANCE   ·   v0 draft, mark it up",
+        "size": "l",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:a2",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 40,
+      "y": -90,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "a2",
+      "meta": {},
+      "props": {
+        "w": 480,
+        "h": 56,
+        "geo": "rectangle",
+        "color": "blue",
+        "fill": "none",
+        "text": "PROBLEM — what we're solving",
+        "size": "m",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:a3",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 40,
+      "y": -20,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "a3",
+      "meta": {},
+      "props": {
+        "w": 480,
+        "h": 250,
+        "geo": "rectangle",
+        "color": "grey",
+        "fill": "semi",
+        "text": "In Canva/Affinity a price is just a text box — no menu semantics.\n\nWe make the menu LINE first-class (name · leader · price · detail), pre-solve typography, give snap-to-grid tactile editing, and render one doc → print PDF + 9:16 TV.",
+        "size": "s",
+        "font": "sans",
+        "align": "start",
+        "verticalAlign": "start"
+      }
+    },
+    {
+      "id": "shape:a4",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 560,
+      "y": -90,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "a4",
+      "meta": {},
+      "props": {
+        "w": 900,
+        "h": 56,
+        "geo": "rectangle",
+        "color": "blue",
+        "fill": "none",
+        "text": "CURRENT STANCE — the UI is a pure projection of an immutable model",
+        "size": "m",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:a5",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 560,
+      "y": -20,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "a5",
+      "meta": {},
+      "props": {
+        "w": 430,
+        "h": 250,
+        "geo": "rectangle",
+        "color": "green",
+        "fill": "semi",
+        "text": "MenuCore  (SwiftPM · 0 UIKit)   ✓ build + 6/6 tests green\n\nModel: MenuDocument · Node · NodeContent (closed enum)\nLayout: Snap solver · GridSpec / Guide\n\nPure values. Fully unit-testable, no canvas.",
+        "size": "s",
+        "font": "sans",
+        "align": "start",
+        "verticalAlign": "start"
+      }
+    },
+    {
+      "id": "shape:a6",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1030,
+      "y": -20,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "a6",
+      "meta": {},
+      "props": {
+        "w": 430,
+        "h": 250,
+        "geo": "rectangle",
+        "color": "green",
+        "fill": "semi",
+        "text": "MenuBuilder  (iPad app)   ✓ builds\n\nDesignSystem: Space · Radius · Palette (tokens)\nViews: CanvasView → NodeView  (READ-ONLY today)\nControllers: NOT BUILT — drag/snap/haptics next.",
+        "size": "s",
+        "font": "sans",
+        "align": "start",
+        "verticalAlign": "start"
+      }
+    },
+    {
+      "id": "shape:a7",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 1030,
+      "y": 150,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "a7",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": -40,
+          "y": 0
+        },
+        "color": "grey",
+        "text": "projects",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:a8",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 40,
+      "y": 300,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "a8",
+      "meta": {},
+      "props": {
+        "w": 1400,
+        "h": 56,
+        "geo": "rectangle",
+        "color": "violet",
+        "fill": "none",
+        "text": "REGION A · APP SHELL — exactly ONE active (deterministic top-level nav)",
+        "size": "m",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:a9",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 40,
+      "y": 400,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "a9",
+      "meta": {},
+      "props": {
+        "w": 240,
+        "h": 110,
+        "geo": "rectangle",
+        "color": "violet",
+        "fill": "semi",
+        "text": "Launch\nrestore last doc?",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:b1",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 360,
+      "y": 400,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "b1",
+      "meta": {},
+      "props": {
+        "w": 240,
+        "h": 110,
+        "geo": "rectangle",
+        "color": "violet",
+        "fill": "semi",
+        "text": "DocumentBrowser\ntemplates + recent",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:b2",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 700,
+      "y": 400,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "b2",
+      "meta": {},
+      "props": {
+        "w": 280,
+        "h": 110,
+        "geo": "rectangle",
+        "color": "violet",
+        "fill": "solid",
+        "text": "Editor  ▸ composite\nhosts Region B",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:b3",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1060,
+      "y": 400,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "b3",
+      "meta": {},
+      "props": {
+        "w": 240,
+        "h": 110,
+        "geo": "rectangle",
+        "color": "violet",
+        "fill": "semi",
+        "text": "Exporter\nPDF · image · TV preview",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:b4",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 280,
+      "y": 445,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "b4",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 80,
+          "y": 0
+        },
+        "color": "grey",
+        "text": "no last doc",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:b5",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 160,
+      "y": 510,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "b5",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 540,
+          "y": 0
+        },
+        "color": "grey",
+        "text": "restore last doc",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:b6",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 600,
+      "y": 445,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "b6",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 100,
+          "y": 0
+        },
+        "color": "grey",
+        "text": "open / new",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:b7",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 700,
+      "y": 478,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "b7",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": -100,
+          "y": 0
+        },
+        "color": "grey",
+        "text": "close",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:b8",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 980,
+      "y": 445,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "b8",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 80,
+          "y": 0
+        },
+        "color": "grey",
+        "text": "export",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:b9",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 1060,
+      "y": 478,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "b9",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": -80,
+          "y": 0
+        },
+        "color": "grey",
+        "text": "done / cancel",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:c1",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 40,
+      "y": 590,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "c1",
+      "meta": {},
+      "props": {
+        "w": 1400,
+        "h": 56,
+        "geo": "rectangle",
+        "color": "light-blue",
+        "fill": "none",
+        "text": "REGION B · EDITOR INTERACTION MODE — active only while A = Editor · exactly ONE",
+        "size": "m",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:c2",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 40,
+      "y": 690,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "c2",
+      "meta": {},
+      "props": {
+        "w": 240,
+        "h": 110,
+        "geo": "rectangle",
+        "color": "light-blue",
+        "fill": "semi",
+        "text": "Placing\ninsert tool armed",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:c3",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 380,
+      "y": 690,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "c3",
+      "meta": {},
+      "props": {
+        "w": 240,
+        "h": 110,
+        "geo": "rectangle",
+        "color": "light-blue",
+        "fill": "semi",
+        "text": "Browsing\nno selection · pan/zoom",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:c4",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 720,
+      "y": 690,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "c4",
+      "meta": {},
+      "props": {
+        "w": 280,
+        "h": 110,
+        "geo": "rectangle",
+        "color": "light-blue",
+        "fill": "solid",
+        "text": "Selected\n≥1 node · inspector shown",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:c5",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 380,
+      "y": 910,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "c5",
+      "meta": {},
+      "props": {
+        "w": 240,
+        "h": 110,
+        "geo": "rectangle",
+        "color": "light-blue",
+        "fill": "semi",
+        "text": "Dragging\nSnap.resolve live · guides",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:c6",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 720,
+      "y": 910,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "c6",
+      "meta": {},
+      "props": {
+        "w": 240,
+        "h": 110,
+        "geo": "rectangle",
+        "color": "light-blue",
+        "fill": "semi",
+        "text": "Resizing\nSnap.resolve live",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:c7",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1040,
+      "y": 910,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "c7",
+      "meta": {},
+      "props": {
+        "w": 240,
+        "h": 110,
+        "geo": "rectangle",
+        "color": "light-blue",
+        "fill": "semi",
+        "text": "TextEditing\ninline keyboard",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:c8",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 620,
+      "y": 735,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "c8",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 100,
+          "y": 0
+        },
+        "color": "grey",
+        "text": "tap node",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:c9",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 720,
+      "y": 765,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "c9",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": -100,
+          "y": 0
+        },
+        "color": "grey",
+        "text": "deselect",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:d1",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 380,
+      "y": 720,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "d1",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": -100,
+          "y": 0
+        },
+        "color": "grey",
+        "text": "pick insert tool",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:d2",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 280,
+      "y": 775,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "d2",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 440,
+          "y": 0
+        },
+        "color": "grey",
+        "text": "tap → places node",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:d3",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 820,
+      "y": 800,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "d3",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": -320,
+          "y": 110
+        },
+        "color": "grey",
+        "text": "drag node",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:d4",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 560,
+      "y": 910,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "d4",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 340,
+          "y": -110
+        },
+        "color": "grey",
+        "text": "release ⟶ commit snap",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:d5",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 860,
+      "y": 800,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "d5",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": -20,
+          "y": 110
+        },
+        "color": "grey",
+        "text": "drag handle",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:d6",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 920,
+      "y": 910,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "d6",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 0,
+          "y": -110
+        },
+        "color": "grey",
+        "text": "release",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:d7",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 960,
+      "y": 800,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "d7",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 200,
+          "y": 110
+        },
+        "color": "grey",
+        "text": "double-tap text",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:d8",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 1200,
+      "y": 910,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "d8",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": -280,
+          "y": -110
+        },
+        "color": "grey",
+        "text": "commit / esc",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:d9",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1320,
+      "y": 910,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "d9",
+      "meta": {},
+      "props": {
+        "w": 300,
+        "h": 170,
+        "geo": "rectangle",
+        "color": "yellow",
+        "fill": "solid",
+        "text": "Snap.resolve() runs HERE →\nmagenta guide flash + Core Haptics tick at the captured edge.\nCore ✓ tested 6/6 · controller = next slice.",
+        "size": "s",
+        "font": "sans",
+        "align": "start",
+        "verticalAlign": "start"
+      }
+    },
+    {
+      "id": "shape:e1",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1680,
+      "y": 300,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "e1",
+      "meta": {},
+      "props": {
+        "w": 560,
+        "h": 56,
+        "geo": "rectangle",
+        "color": "orange",
+        "fill": "none",
+        "text": "ORTHOGONAL REGIONS — run concurrently with A & B",
+        "size": "m",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:e2",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1680,
+      "y": 376,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "e2",
+      "meta": {},
+      "props": {
+        "w": 250,
+        "h": 44,
+        "geo": "rectangle",
+        "color": "orange",
+        "fill": "none",
+        "text": "D · SYNC",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:e3",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1680,
+      "y": 440,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "e3",
+      "meta": {},
+      "props": {
+        "w": 250,
+        "h": 80,
+        "geo": "rectangle",
+        "color": "orange",
+        "fill": "semi",
+        "text": "Offline\nlocal mirror only",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:e4",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1680,
+      "y": 560,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "e4",
+      "meta": {},
+      "props": {
+        "w": 250,
+        "h": 80,
+        "geo": "rectangle",
+        "color": "orange",
+        "fill": "semi",
+        "text": "Syncing\ndraining queue",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:e5",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1680,
+      "y": 680,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "e5",
+      "meta": {},
+      "props": {
+        "w": 250,
+        "h": 80,
+        "geo": "rectangle",
+        "color": "orange",
+        "fill": "semi",
+        "text": "Synced\nreactive (Convex)",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:e6",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1680,
+      "y": 800,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "e6",
+      "meta": {},
+      "props": {
+        "w": 250,
+        "h": 80,
+        "geo": "rectangle",
+        "color": "orange",
+        "fill": "semi",
+        "text": "Conflict\nLWW per field",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:e7",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 1805,
+      "y": 520,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "e7",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 0,
+          "y": 40
+        },
+        "color": "grey",
+        "text": "online + queued",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:e8",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 1805,
+      "y": 640,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "e8",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 0,
+          "y": 40
+        },
+        "color": "grey",
+        "text": "drained",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:e9",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 1680,
+      "y": 720,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "e9",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 0,
+          "y": -200
+        },
+        "color": "grey",
+        "text": "net lost",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:f1",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 1930,
+      "y": 600,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "f1",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 0,
+          "y": 200
+        },
+        "color": "grey",
+        "text": "clash",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:f2",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 1805,
+      "y": 800,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "f2",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 0,
+          "y": -40
+        },
+        "color": "grey",
+        "text": "resolved",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:f3",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1990,
+      "y": 376,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "f3",
+      "meta": {},
+      "props": {
+        "w": 250,
+        "h": 44,
+        "geo": "rectangle",
+        "color": "red",
+        "fill": "none",
+        "text": "E · AUTH",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:f4",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1990,
+      "y": 440,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "f4",
+      "meta": {},
+      "props": {
+        "w": 250,
+        "h": 80,
+        "geo": "rectangle",
+        "color": "red",
+        "fill": "semi",
+        "text": "SignedOut",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:f5",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1990,
+      "y": 560,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "f5",
+      "meta": {},
+      "props": {
+        "w": 250,
+        "h": 80,
+        "geo": "rectangle",
+        "color": "red",
+        "fill": "semi",
+        "text": "Authenticating\nClerk OIDC",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:f6",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1990,
+      "y": 680,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "f6",
+      "meta": {},
+      "props": {
+        "w": 250,
+        "h": 80,
+        "geo": "rectangle",
+        "color": "red",
+        "fill": "semi",
+        "text": "SignedIn\nper-restaurant tenant",
+        "size": "s",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:f7",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 2115,
+      "y": 520,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "f7",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 0,
+          "y": 40
+        },
+        "color": "grey",
+        "text": "begin",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:f8",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 2115,
+      "y": 640,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "f8",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 0,
+          "y": 40
+        },
+        "color": "grey",
+        "text": "token ok",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:f9",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 1990,
+      "y": 720,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "f9",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 0,
+          "y": -200
+        },
+        "color": "grey",
+        "text": "sign out",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:g1",
+      "typeName": "shape",
+      "type": "arrow",
+      "x": 2240,
+      "y": 600,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "g1",
+      "meta": {},
+      "props": {
+        "start": {
+          "x": 0,
+          "y": 0
+        },
+        "end": {
+          "x": 0,
+          "y": -80
+        },
+        "color": "grey",
+        "text": "fail / cancel",
+        "size": "s",
+        "font": "sans"
+      }
+    },
+    {
+      "id": "shape:g2",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1680,
+      "y": 920,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "g2",
+      "meta": {},
+      "props": {
+        "w": 560,
+        "h": 250,
+        "geo": "rectangle",
+        "color": "yellow",
+        "fill": "solid",
+        "text": "DETERMINISM / THE ABSTRACTION CLAIM\n\nview config = (A leaf) × (B leaf, iff A=Editor) × (D leaf) × (E leaf)\nRegions are INDEPENDENT → implement 4+6+4+3 = 17 states, NOT the cross-product.\nWhile editing: 6×4×3 = 72 reachable configs, composed — not 72 hand-built screens.\n\nCHALLENGE THIS: are B's 6 modes the right cut? Is Placing a mode or a tool? Is Resizing really distinct from Dragging?",
+        "size": "s",
+        "font": "sans",
+        "align": "start",
+        "verticalAlign": "start"
+      }
+    },
+    {
+      "id": "shape:g3",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 40,
+      "y": 1100,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "g3",
+      "meta": {},
+      "props": {
+        "w": 1240,
+        "h": 56,
+        "geo": "rectangle",
+        "color": "light-violet",
+        "fill": "none",
+        "text": "MOTION INTENT — the 'feel' of each key transition",
+        "size": "m",
+        "font": "sans",
+        "align": "middle",
+        "verticalAlign": "middle"
+      }
+    },
+    {
+      "id": "shape:g4",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 40,
+      "y": 1180,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "g4",
+      "meta": {},
+      "props": {
+        "w": 290,
+        "h": 140,
+        "geo": "rectangle",
+        "color": "light-violet",
+        "fill": "semi",
+        "text": "Launch → Editor\nshared-element paper zoom-in · 0.35s spring",
+        "size": "s",
+        "font": "sans",
+        "align": "start",
+        "verticalAlign": "start"
+      }
+    },
+    {
+      "id": "shape:g5",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 360,
+      "y": 1180,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "g5",
+      "meta": {},
+      "props": {
+        "w": 290,
+        "h": 140,
+        "geo": "rectangle",
+        "color": "light-violet",
+        "fill": "semi",
+        "text": "Selected → Dragging\nnode lifts (scale 1.03 + shadow) · .selection haptic on grab",
+        "size": "s",
+        "font": "sans",
+        "align": "start",
+        "verticalAlign": "start"
+      }
+    },
+    {
+      "id": "shape:g6",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 680,
+      "y": 1180,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "g6",
+      "meta": {},
+      "props": {
+        "w": 290,
+        "h": 140,
+        "geo": "rectangle",
+        "color": "light-violet",
+        "fill": "semi",
+        "text": "Snap fires (Drag/Resize)\nmagenta guide flash + .impact(rigid) tick",
+        "size": "s",
+        "font": "sans",
+        "align": "start",
+        "verticalAlign": "start"
+      }
+    },
+    {
+      "id": "shape:g7",
+      "typeName": "shape",
+      "type": "geo",
+      "x": 1000,
+      "y": 1180,
+      "rotation": 0,
+      "isLocked": false,
+      "opacity": 1,
+      "parentId": "page:76ce5063",
+      "index": "g7",
+      "meta": {},
+      "props": {
+        "w": 280,
+        "h": 140,
+        "geo": "rectangle",
+        "color": "light-violet",
+        "fill": "semi",
+        "text": "Editor → Exporter\nsheet rises · canvas dims → scale 0.96",
+        "size": "s",
+        "font": "sans",
+        "align": "start",
+        "verticalAlign": "start"
+      }
+    }
+  ]
+}
