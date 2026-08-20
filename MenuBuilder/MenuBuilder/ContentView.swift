@@ -2,20 +2,42 @@
 //  ContentView.swift
 //  MenuBuilder
 //
-//  App root: owns the document state and hosts the canvas. Light-theme-first.
-//  The editor controller (drag/snap/haptics) will be injected here as a Controller.
+//  App root. Owns the single AppState store and routes between the chooser
+//  and the active editor mode. No layout logic lives here — pure routing.
+//  The asymmetric transition gives the chooser a "lift off" feel on commit.
 //
 
 import SwiftUI
-import MenuCore
 
 struct ContentView: View {
-    @State private var document = MenuDocument.sampleLunch()
+    @State private var state = AppState()
 
     var body: some View {
-        CanvasView(document: document)
-            .preferredColorScheme(.light)
-            .ignoresSafeArea()
+        Group {
+            if state.isChooserVisible {
+                ModeChooserView(state: state)
+                    .transition(.asymmetric(
+                        insertion: .opacity,
+                        removal: .move(edge: .top).combined(with: .opacity)
+                    ))
+            } else {
+                NavigationStack {
+                    switch state.editMode {
+                    case .realView:
+                        CanvasShell(state: state)
+                    case .abstraction:
+                        AbstractionView(state: state)
+                    }
+                }
+                .transition(.asymmetric(
+                    insertion: .move(edge: .bottom).combined(with: .opacity),
+                    removal: .opacity
+                ))
+            }
+        }
+        .animation(.spring(duration: 0.5, bounce: 0.08), value: state.isChooserVisible)
+        .preferredColorScheme(.light)
+        .ignoresSafeArea()
     }
 }
 
